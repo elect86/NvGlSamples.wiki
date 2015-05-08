@@ -6,5 +6,5 @@ test
 
 list
 
-1. 1. one
-1. 2. two
+* 1. 1. one
+* 1. 2. two
