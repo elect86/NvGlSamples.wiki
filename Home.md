@@ -14,4 +14,4 @@ list
     ciao
      cioa
 
-*asterisk*
+*asterisk* _underscore_
