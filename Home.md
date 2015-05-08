@@ -13,3 +13,5 @@ list
 
     ciao
      cioa
+
+*asterisk*
